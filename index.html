@@ -1,61 +1,72 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon" />
+  </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página de login</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
+  <body>
     <main class="container">
-        <form>
-            <h1>Página de login</h1>
+      <form class="form">
+        <h1>Página de login</h1>
 
-            <div class="input-box">
-                <input type="email" placeholder="Usuário">
-                <ion-icon name="person"></ion-icon>
-            </div>
+        <div class="input-box">
+          <div>
+            <ion-icon name="person"></ion-icon>
+            <label>Nome de Usuário *</label>
+          </div>
+          <input type="email" placeholder="usuario" />
+        </div>
 
-            <div class="input-box">
-                <input type="password" placeholder="Senha">
-                <ion-icon name="eye"></ion-icon>
-            </div>
+        <div class="input-box">
+          <div>
+            <ion-icon name="eye"></ion-icon>
+            <label>Senha *</label>
+          </div>
+          <input type="password" placeholder="******" />
+        </div>
 
-            <div class="remember-forgot">
-                <label>
-                    <input type="checkbox">
-                    Lembrar minha senha
-                </label>
-                <a href="#">Esqueci minha senha</a>
-            </div>
+        <div class="remember-forgot">
+          <label>
+            <input type="checkbox" />
+            Lembrar minha senha
+          </label>
+          <a href="#">Esqueci minha senha</a>
+        </div>
 
-            <button type="submit">LOGIN</button>
+        <button class="btn" id="login_button" type="submit">Login</button>
 
-            <div class="social-login">
+        <div class="btn-container social-login">
+          <button class="btn btn-google">
+            <ion-icon name="logo-google"></ion-icon>
+            Logar com Google
+          </button>
 
-                <button class="btn-google">
-                 <ion-icon name="logo-google"></ion-icon>
-                 Logar com Google
-                </button>
+          <button class="btn btn-Facebook">
+            <ion-icon name="logo-facebook"></ion-icon>
+            Logar com Facebook
+          </button>
+        </div>
 
-                <button class="btn-Facebook">
-                 <ion-icon name="logo-facebook"></ion-icon>  
-                    Logar com Facebook
-                </button>
-
-            </div>
-
-            <div class="Register-link">
-                <p>Não tem uma conta? <a href="#">Cadastre-se</a></p>
-            </div>
-
-        </form>
+        <div class="register-link">
+          <p>Não tem uma conta? <a href="#">Cadastre-se</a></p>
+        </div>
+      </form>
     </main>
 
     <!-- Ionicons (obrigatório) -->
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-</body>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+      defer
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+      defer
+    ></script>
+  </body>
 </html>
